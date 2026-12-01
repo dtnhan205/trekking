@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#10271f">
+    <meta name="description" content="Cổng trekking offline khám phá Vườn quốc gia Bù Gia Mập.">
+    <title>Bù Gia Mập | Trekking Portal</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Bù Gia Mập, trang chủ">
+        <img src="assets/mark.svg" alt="" width="34" height="34">
+        <span><b>BÙ GIA MẬP</b><small>WILD TRAILS · LOCAL PORTAL</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="offline-badge"><i></i> OFFLINE READY</span>
+        <button class="icon-button" id="menu-button" aria-label="Mở điều hướng" title="Điều hướng"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/rainforest.svg" alt="">
+          <span class="hero-grain"></span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> BẮC ĐỒNG NAI · VIỆT NAM</p>
+          <h1 id="hero-title">Rừng gọi.<br><em>Mình đi.</em></h1>
+          <p class="hero-description">Rời khỏi những con đường quen. Chạm vào nhịp thở nguyên sơ của Bù Gia Mập.</p>
+          <a class="primary-button" href="#routes">Khám phá hành trình <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <div class="hero-meta"><span><b>1.155</b> loài thực vật</span><span><b>Rừng thường xanh</b> & bán thường xanh</span><span><b>Offline</b> trong mạng đoàn</span></div>
+        </div>
+        <div class="hero-caption"><span>11°59′ N</span><span class="caption-rule"></span><span>ĐI VÀO VÙNG XANH</span></div>
+        <span class="hero-index">01 <i>/</i> 06</span>
+      </section>
+
+      <section class="welcome section-wrap" aria-label="Giới thiệu">
+        <div class="welcome-copy">
+          <span class="eyebrow">CHUYẾN ĐI BẮT ĐẦU Ở ĐÂY</span>
+          <h2>Đi sâu hơn.<br><em>Thấy nhiều hơn.</em></h2>
+        </div>
+        <p>Cổng thông tin của đoàn, lưu sẵn trên thiết bị. Mở bản đồ, xem các checkpoint và tìm hiểu khu rừng ngay cả khi không có sóng.</p>
+      </section>
+
+      <section id="routes" class="section-wrap explorer">
+        <div class="section-heading">
+          <div><span class="eyebrow">LỐI MÒN ĐANG CHỜ</span><h2>Chọn nhịp của bạn</h2></div>
+          <span class="heading-note">CÁC TUYẾN ĐƯỢC VQG NHẮC ĐẾN</span>
+        </div>
+        <div class="route-grid route-grid-four">
+          <button class="route-card route-forest route-day" data-route="day-8km">
+            <img src="assets/forest.svg" alt="">
+            <span class="route-number">TREKKING TRONG NGÀY · 2026</span>
+            <span class="route-title">Vòng rừng gần 8 km</span>
+            <span class="route-detail">Xuống suối · nghỉ trưa · leo dốc trở về</span>
+            <span class="route-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+          </button>
+          <button class="route-card route-forest" data-route="dak-ka-manh">
+            <img src="assets/forest.svg" alt="">
+            <span class="route-number">ĐẮK KA · ĐẮK MANH</span>
+            <span class="route-title">Từ suối đến điểm hạ trại</span>
+            <span class="route-detail">Chương trình 2 ngày 1 đêm từng được giới thiệu</span>
+            <span class="route-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+          </button>
+          <button class="route-card route-stream" data-route="dak-ka-luu-ly">
+            <img src="assets/stream.svg" alt="">
+            <span class="route-number">ĐẮK KA · LƯU LY</span>
+            <span class="route-title">Theo dòng suối Lưu Ly</span>
+            <span class="route-detail">Chương trình 2 ngày 1 đêm từng được giới thiệu</span>
+            <span class="route-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+          </button>
+          <button class="route-card route-waterfall" data-route="dak-bo">
+            <img src="assets/waterfall.svg" alt="">
+            <span class="route-number">GIẾNG TRỜI · ĐẮK BÔ</span>
+            <span class="route-title">Vào sâu vùng rừng</span>
+            <span class="route-detail">Chương trình 3 ngày 2 đêm từng được giới thiệu</span>
+            <span class="route-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+          </button>
+        </div>
+        <div class="trail-alert"><span class="alert-mark">!</span><p><b>Đường mòn đang được chuẩn hóa.</b> Bài viết của Vườn quốc gia ngày 02/11/2026 mô tả hệ thống dấu sơn là định hướng đang nghiên cứu/xây dựng. Thông tin trên portal không thay thế bản đồ tuyến, hướng dẫn viên hay xác nhận tuyến đang mở.</p><button class="text-button" data-open="trail-status">Tìm hiểu trước khi đi <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+      </section>
+
+      <section class="map-section" id="map3d" aria-labelledby="map-heading">
+        <div class="map-toolbar">
+          <div class="map-title"><span class="eyebrow">MÔ HÌNH ĐỊA HÌNH 3D · OFFLINE</span><h2 id="map-heading">Đi giữa vùng xanh</h2></div>
+          <div class="map-controls"><button class="map-control primary-control" id="locate-button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span>Vị trí của tôi</span></button><button class="map-control" id="map-reset" aria-label="Đặt lại góc nhìn" title="Đặt lại góc nhìn"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"/></svg></button></div>
+        </div>
+        <div class="map-canvas-wrap">
+          <canvas id="terrain-canvas" aria-label="Mô hình địa hình 3D minh họa Vườn quốc gia Bù Gia Mập"></canvas>
+          <div class="map-top-label"><span class="map-live-dot"></span><span id="map-status">MÔ HÌNH MINH HỌA · KHÔNG CÓ INTERNET</span></div>
+          <div class="map-position-chip" id="position-chip" aria-live="polite">Bật vị trí để hiện tọa độ của bạn</div>
+          <div class="map-bottom-label"><span>RỪNG · SUỐI · LỐI MÒN</span><span class="map-scale">BÙ GIA MẬP</span></div>
+          <div class="map-loading" id="map-loading">Đang dựng địa hình 3D…</div>
+        </div>
+        <div class="map-footnote"><span>⌖</span><p>Địa hình và lối mòn là hình minh họa, không phải bản đồ dẫn đường hoặc dữ liệu độ cao chính thức. Ghim GPS chỉ đặt tương đối trên mô hình. Hãy đi cùng hướng dẫn viên và dùng bản đồ tuyến được Vườn xác nhận.</p></div>
+      </section>
+
+      <section class="plan-band">
+        <div class="plan-inner">
+          <div class="plan-heading"><span class="eyebrow">LƯU Ý CHO CHUYẾN ĐI</span><h2>Chuẩn bị gọn.<br><em>Đi rừng an tâm.</em></h2><p>Checklist được lưu trên thiết bị này, không cần mạng. Tích các món bạn đã chuẩn bị.</p></div>
+          <div class="packing-list" id="packing-list" aria-label="Checklist chuẩn bị trekking">
+            <label><input type="checkbox" data-pack="water"><span><b>Nước uống cá nhân</b><small>Không uống nước suối chưa xử lý</small></span></label>
+            <label><input type="checkbox" data-pack="shoes"><span><b>Giày bám tốt</b><small>Địa hình rừng, dốc và đá ẩm</small></span></label>
+            <label><input type="checkbox" data-pack="rain"><span><b>Áo mưa & quần áo khô</b><small>Thời tiết và mực nước có thể đổi</small></span></label>
+            <label><input type="checkbox" data-pack="firstaid"><span><b>Thuốc cá nhân & sơ cứu</b><small>Báo trưởng đoàn về tình trạng sức khỏe</small></span></label>
+            <label><input type="checkbox" data-pack="phone"><span><b>Điện thoại chống nước</b><small>Tải nội dung offline, sạc đầy pin</small></span></label>
+            <label><input type="checkbox" data-pack="guide"><span><b>Xác nhận với Vườn</b><small>Đăng ký tuyến và hướng dẫn viên</small></span></label>
+            <div class="packing-progress"><span id="packing-count">0/6 đã sẵn sàng</span><button id="reset-packing" type="button">Bỏ chọn tất cả</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap challenge-section" id="challenges">
+        <div class="challenge-intro"><span class="eyebrow">THỬ THÁCH TREKKING</span><h2>Đi chậm.<br><em>Khám phá thật sâu.</em></h2><p>Những thử thách quan sát thiên nhiên và tinh thần đồng đội. Tích hoàn thành để lưu tiến độ trên thiết bị này.</p><div class="challenge-meter"><div><span id="challenge-count">0 / 3</span><b>ĐÃ HOÀN THÀNH</b></div><div class="meter-track"><i id="challenge-meter-fill"></i></div></div></div>
+        <div class="challenge-cards">
+          <label class="challenge-card"><input type="checkbox" data-challenge="quiet"><span class="challenge-number">01</span><span><b>60 giây lắng nghe</b><small>Đứng yên cùng nhóm. Mỗi người kể tên một âm thanh tự nhiên đã nghe.</small></span><span class="challenge-check" aria-hidden="true"></span></label>
+          <label class="challenge-card"><input type="checkbox" data-challenge="canopy"><span class="challenge-number">02</span><span><b>Nhìn lên ba tầng lá</b><small>Quan sát tán cây từ thấp lên cao, không bẻ lá hay rời khỏi lối đi.</small></span><span class="challenge-check" aria-hidden="true"></span></label>
+          <label class="challenge-card"><input type="checkbox" data-challenge="buddy"><span class="challenge-number">03</span><span><b>Đảm bảo cả nhóm đủ người</b><small>Kiểm tra bạn đồng hành tại điểm nghỉ trước khi tiếp tục.</small></span><span class="challenge-check" aria-hidden="true"></span></label>
+          <button class="challenge-quiz-link" data-open="challenge">Mở câu hỏi an toàn trong rừng <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </section>
+
+      <section class="feature-band">
+        <div class="feature-art"><img src="assets/canopy.svg" alt=""></div>
+        <div class="feature-copy">
+          <span class="eyebrow">MỘT KHU RỪNG ĐANG SỐNG</span>
+          <h2>Nhìn gần hơn.<br><em>Giữ nhẹ bước chân.</em></h2>
+          <p>Rừng thường xanh, tiếng chim trên tán lá và những dòng suối ẩn dưới bóng cây. Quan sát bằng mắt, để thiên nhiên nguyên vẹn sau mỗi bước chân.</p>
+          <button class="text-button" data-open="nature">Ghé thăm cẩm nang thiên nhiên <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </section>
+
+      <section class="section-wrap portal-grid" aria-label="Khám phá cổng thông tin">
+        <div class="section-heading">
+          <div><span class="eyebrow">MANG THEO TRONG TÚI ÁO</span><h2>Mọi thứ cho chuyến đi</h2></div>
+          <span class="heading-note">LƯU TRỰC TIẾP TRÊN THIẾT BỊ</span>
+        </div>
+        <div class="portal-list">
+          <button class="portal-item" data-jump-map><span class="portal-icon"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/></svg></span><span><b>Bản đồ địa hình 3D</b><small>Mô hình minh họa · Tùy chọn vị trí GPS</small></span><svg class="item-arrow" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          <button class="portal-item" data-open="guide"><span class="portal-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.8 8.5 21 9.4l-4.5 4.4 1.1 6.2L12 17.1l-5.6 2.9 1.1-6.2L3 9.4l6.2-.9L12 3Z"/></svg></span><span><b>Cẩm nang trekking</b><small>Chuẩn bị và nguyên tắc an toàn</small></span><svg class="item-arrow" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          <button class="portal-item" data-open="gallery"><span class="portal-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 20"/></svg></span><span><b>Thư viện hành trình</b><small>Ảnh, clip và âm thanh đã tải sẵn</small></span><svg class="item-arrow" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          <button class="portal-item" data-jump-challenges><span class="portal-icon"><svg viewBox="0 0 24 24"><path d="m5 4 7-2 7 2v6c0 5-3 8-7 10-4-2-7-5-7-10V4Zm7 2v5l4 2"/></svg></span><span><b>Thử thách trong rừng</b><small>Quan sát, ghi nhớ, khám phá</small></span><svg class="item-arrow" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </section>
+
+      <section class="contact-band">
+        <div class="section-wrap contact-inner">
+          <div><span class="eyebrow">XÁC NHẬN TRƯỚC NGÀY KHỞI HÀNH</span><h2>Hỏi trực tiếp<br><em>đơn vị quản lý Vườn.</em></h2><p>Hỏi tuyến đang mở, thời tiết, phương án hướng dẫn, chi phí và quy định vào rừng. Đừng dựa vào lịch trình cũ trên mạng.</p></div>
+          <div class="contact-actions"><a class="primary-button" href="tel:0384798799">Gọi trung tâm du lịch <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.4 2.7a2 2 0 0 1-.6 1.7L7 10a16 16 0 0 0 7 7l1.9-1.9a2 2 0 0 1 1.7-.6l2.7.4a2 2 0 0 1 1.7 2Z"/></svg></a><a class="contact-email" href="mailto:trungtamttdlchbt@gmail.com">trungtamttdlchbt@gmail.com</a><small>0384 798 799 · Thôn Bù Lư, xã Bù Gia Mập, Đồng Nai</small><a class="contact-email" href="tel:02713724237">Văn phòng Vườn: 02713 724 237</a></div>
+        </div>
+      </section>
+
+      <section class="closing section-wrap">
+        <div><span class="eyebrow">THE FOREST IS CLOSER THAN YOU THINK</span><h2>Hành trình bắt đầu<br><em>từ bước chân đầu tiên.</em></h2></div>
+        <button class="round-button" data-open="guide" aria-label="Mở cẩm nang"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+      </section>
+      <footer class="footer"><a class="brand footer-brand" href="#home"><img src="assets/mark.svg" alt="" width="28" height="28"><span><b>BÙ GIA MẬP</b><small>WILD TRAILS · LOCAL PORTAL</small></span></a><p>Nội dung trekking được rà soát ngày 01/12/2026 · Mở mục Nguồn tham khảo để xem cơ sở thông tin.</p><button class="footer-source" data-open="sources">Nguồn tham khảo</button></footer>
+    </main>
+
+    <dialog id="content-dialog" class="content-dialog">
+      <form method="dialog"><button class="icon-button close-button" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+      <div id="dialog-content"></div>
+    </dialog>
+    <script src="app.js"></script>
+    <script type="module" src="map3d.js"></script>
+  </body>
+</html>
